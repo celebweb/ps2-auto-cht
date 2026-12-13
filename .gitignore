@@ -1,0 +1,5 @@
+*.o
+*_irx.c
+auto_cht.elf
+ws_repo/
+__pycache__/
