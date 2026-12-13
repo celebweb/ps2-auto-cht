@@ -1,10 +1,10 @@
 # PS2 Auto-CHT Offline (OPL Cheat Generator)
 
-[🇪🇸 Español](#español) | [🇺🇸 English](#english)
+[🇪🇸 Español](#español-) | [🇺🇸 English](#english-)
 
 ---
 
-## Español [🇪🇸]
+## Español 🇪🇸
 
 **PS2 Auto-CHT** es una herramienta homebrew nativa para PlayStation 2 diseñada para escanear tus juegos en formato ISO dentro de un pendrive USB (FAT32) y generar automáticamente sus archivos de trucos/widescreen (`.cht`) en la carpeta `mass:/CHT/` para usarlos directamente en **Open PS2 Loader (OPL)**, sin necesidad de sacar el USB ni usar una computadora.
 
@@ -23,6 +23,7 @@
 
 ### Compilación (Desarrolladores)
 El proyecto fue desarrollado en **Linux** utilizando **Docker** y la imagen oficial de `ps2dev` (funciona igual en Windows/Mac con Docker Desktop):
+
 ```bash
 # 1. Empaquetar los archivos .cht en cheats_db.h
 python3 build_db.py
@@ -32,12 +33,12 @@ docker run --rm -v "\$PWD":/src -w /src ps2dev/ps2dev:latest sh -c 'export PATH=
 ```
 
 ### Transparencia y Créditos
-* **Desarrollo asistido por IA:** Este proyecto fue creado e iterado con la asistencia de Inteligencia Artificial como herramienta de programación y depuración para arquitectura PS2/MIPS.
-* **Base de datos de trucos:** Empaquetada a partir de la colección pública de códigos Widescreen/Cheats de la comunidad de PS2.
+* **Código fuente (Licencia MIT):** Escrito e iterado con la asistencia de Inteligencia Artificial para arquitectura PS2/MIPS.
+* **Base de datos de trucos:** Empaquetada a partir del proyecto comunitario `PS2-Widescreen/OPL-Widescreen-Cheats` (mantenido por `@israpps` y colaboradores de la escena de PS2/PCSX2). Los códigos pertenecen a sus respectivos autores originales.
 
 ---
 
-## English [🇺🇸]
+## English 🇺🇸
 
 **PS2 Auto-CHT** is a native PlayStation 2 homebrew tool that scans your ISO games on a FAT32 USB drive and automatically generates their cheat/widescreen files (`.cht`) inside `mass:/CHT/` for **Open PS2 Loader (OPL)**—directly on the console, with no PC required.
 
@@ -56,6 +57,7 @@ docker run --rm -v "\$PWD":/src -w /src ps2dev/ps2dev:latest sh -c 'export PATH=
 
 ### Building from Source
 Developed on **Linux** using **Docker** and the official `ps2dev` toolchain (cross-platform via Docker):
+
 ```bash
 # 1. Pack .cht files into cheats_db.h
 python3 build_db.py
@@ -65,5 +67,5 @@ docker run --rm -v "\$PWD":/src -w /src ps2dev/ps2dev:latest sh -c 'export PATH=
 ```
 
 ### Transparency & Credits
-* **AI-Assisted Development:** This project was built and debugged with the assistance of Artificial Intelligence for PS2/MIPS homebrew development.
-* **Cheat Database:** Packaged from the community PS2 Widescreen/Cheats repository.
+* **Source Code (MIT License):** Written and debugged with the assistance of Artificial Intelligence for PS2/MIPS homebrew development.
+* **Cheat Database:** Packaged from the community repository `PS2-Widescreen/OPL-Widescreen-Cheats` (maintained by `@israpps` and PS2/PCSX2 community contributors). All cheat codes belong to their respective original authors.
