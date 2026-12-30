@@ -64,6 +64,6 @@ with open(OUTPUT_HEADER, "w", encoding="utf-8") as out:
         out.write(f"    {chunk},\n")
     out.write("};\n\n#endif\n")
 
-print(f"Listo: {len(sorted_ids)} juegos empaquetados ({len(final_bin) / 1024:.1f} KB totales).")
+print(f"Done / Listo: {len(sorted_ids)} games / juegos ({len(final_bin) / 1024:.1f} KB).")
 if ignored:
-    print(f"Archivos .cht ignorados por formato no estandar ({len(ignored)}): {', '.join(ignored[:10])}")
+    print(f"Ignored / Ignorados (.cht no estandar) ({len(ignored)}): {', '.join(ignored[:10])}")
